@@ -1,8 +1,8 @@
 {
   "name": "calcite-snippets",
   "displayName": "Calcite snippets VS Code",
-  "publisher": "calcite-dev",
-  "version": "1.0.0-beta",
+  "publisher": "K-Dev",
+  "version": "0.1.0",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -11,7 +11,7 @@
     "Snippets",
     "Other"
   ],
-  "icon": "images/icon.png",
+  "icon": "./images/icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/KaronteDev/calcite-snippets-vscode"
