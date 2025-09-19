@@ -103,4 +103,4 @@ If you find a bug or have a suggestion, please open an issue on the [GitHub repo
 
 ---
 
-© 2025 calcite-dev. Not affiliated with Esri. All Calcite Design System trademarks belong to their respective owners.
+© 2025 K-dev. Not affiliated with Esri. All Calcite Design System trademarks belong to their respective owners.
