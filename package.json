@@ -1,0 +1,44 @@
+{
+  "name": "calcite-snippets",
+  "displayName": "Calcite snippets VS Code",
+  "publisher": "calcite-dev",
+  "version": "1.0.0-beta",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "description": "Snippets for Calcite Design System components.",
+  "categories": [
+    "Snippets",
+    "Other"
+  ],
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KaronteDev/calcite-snippets-vscode"
+  },
+  "homepage": "https://github.com/KaronteDev/calcite-snippets-vscode",
+  "bugs": {
+    "url": "https://github.com/KaronteDev/calcite-snippets-vscode/issues"
+  },
+  "keywords": [
+    "calcite",
+    "esri",
+    "components",
+    "html",
+    "snippets"
+  ],
+  "contributes": {
+    "html.customData": [
+      "./vscode.html-custom-data.json"
+    ],
+    "css.customData": [
+      "./vscode.css-custom-data.json"
+    ],
+    "snippets": [
+      {
+        "language": "html",
+        "path": "./calcite.code-snippets"
+      }
+    ]
+  }
+}
